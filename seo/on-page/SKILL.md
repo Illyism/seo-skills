@@ -2,7 +2,7 @@
 name: on-page
 description: Run a fast technical + on-page SEO check and ship structural fixes (SSR HTML, indexability, title, H1, direct lead, Q&A H2s, HTML table, site focus, AI citation readiness). Use when the user asks for /on-page, an on-page check, on-page SEO, or a combined technical and on-page page audit.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: illyism
   source: https://il.ly/skills/on-page
 ---
@@ -25,6 +25,7 @@ Short rule: **`SSR HTML -> Title -> H1 -> Direct Lead -> Q&A H2s -> HTML <table>
 Nothing on-page counts if crawlers cannot render or index the page cleanly:
 
 - **SSR HTML:** Core copy, `<h1>`, `<h2>`s, pricing, and `<table>`s must render in initial server HTML (no client-only empty shell or `<Suspense fallback={null}>` hiding main content).
+- **SSR `<nav>` & popovers:** Top navigation links (including hover/popover/mega-menu items) must render as real `<a href>` tags in initial SSR HTML (never click-only portals, `onClick` handlers, or JS viewport checks that unmount desktop `<nav>` on mobile; use CSS visibility/breakpoints instead). Verify with `curl -s <url> | rg '<target-path>'`.
 - **HTTP & canonical:** Returns `200`, self-referencing canonical URL, no accidental `noindex`, and no multi-hop redirect chains (`1`-hop `301` max).
 - **Bot & AI crawler access:** Public pages allow `Googlebot`, `Bingbot` (feeds ChatGPT web search), `OAI-SearchBot`, and `PerplexityBot` in `robots.txt` without accidental WAF blocks.
 - **Locale & mobile:** Non-US pages use a ccTLD or clean locale prefix (`/de/`, `/fr/`, `/es/`, `/nl/`) with no forced IP/language auto-redirect blocking bots. Zero horizontal overflow on 375px mobile (mobile fires `2x` more AI Overviews than desktop).
@@ -40,6 +41,7 @@ Check every item against the primary search query:
 - **`<h2>`s (query-aligned & Q&A):** Turn vague headings (`Overview`, `Details`, `Conclusion`) into real buyer questions and sub-intents (`What is X?`, `How much does X cost?`, `X vs Y`, `How to ...`). Promote core `<h3>` sections to `<h2>`.
 - **HTML `<table>` (at least one real `<table>`):** Replace `<dl>` lists or card grids of specs, pricing, tiers, rules, or tool comparisons with a semantic SSR `<table>` (`<caption>`, `<thead>`, `<th scope="col|row">`, real numbers) placed in the upper half of the page.
 - **Visible Q&A section:** Add concise visible answers to 3-5 top buyer objections if the page lacks a FAQ block. Keep answers factual and grounded in verified product/source data.
+- **Sitewide `<nav>` vs. footer:** Keep core buyer-noun money pages (Products, Solutions, Features, key Tools/Templates) at click-depth 1 in `<header><nav>` with clean anchor text, strip off-topic or `noindex` URLs from `<nav>` so they do not dilute `siteFocusScore`/`siteRadius`, and park secondary `/vs/*` or long-tail links in the SSR `<footer>` without reusing identical anchor text across competing URLs.
 - **Internal links & off-page hook:** Link to related hub/comparison pages with descriptive anchors. If the page also needs backlinks, prioritize **contextual dofollow placements on pages with real organic traffic (`traffic > 0`) pointing straight to this URL** (`5.5x` stronger than raw Domain DR, and the top link predictor for ChatGPT citations).
 
 ## Workflow
