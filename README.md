@@ -1,7 +1,7 @@
 <h1 align="center">SEO Skills for Claude Code, Cursor &amp; AI Agents</h1>
 
 <p align="center">
-  <strong>30 open-source <code>SKILL.md</code> workflows that end in a merged PR or a file in your repo, not an audit PDF.</strong>
+  <strong>31 open-source <code>SKILL.md</code> workflows that end in a merged PR or a file in your repo, not an audit PDF.</strong>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://il.ly/skills">Web catalog</a> ·
   <a href="#install">Install</a> ·
-  <a href="#all-30-seo-skills">Skills</a> ·
+  <a href="#all-31-seo-skills">Skills</a> ·
   <a href="#end-to-end-seo-workflows">Workflows</a> ·
   <a href="#live-seo-data-via-mcp-servers">MCP servers</a> ·
   <a href="#sponsors">Sponsors</a> ·
@@ -26,7 +26,7 @@
 ## Install
 
 ```bash
-# All 30 skills
+# All 31 skills
 npx skills add Illyism/seo-skills
 
 # One skill
@@ -56,7 +56,7 @@ Most SEO prompt packs produce checklists and health scores. Each skill here ends
 
 ![Outputs shipped by the skills: a robots.ts crawler fix, a seo/kb/proof folder, a competitor /vs/ pricing page, and ChatGPT and Perplexity citations](assets/seo-skills-output-engine.webp)
 
-## All 30 SEO skills
+## All 31 SEO skills
 
 ### Technical, research, and on-page
 
@@ -72,6 +72,7 @@ Most SEO prompt packs produce checklists and health scores. Each skill here ends
 | [`internal-linking`](seo/internal-linking/SKILL.md) | A link-graph audit (`scripts/internal-link-graph.mjs`) and body links from your top posts into `/pricing`, `/vs/*`, and `/tools/*` | *"Run `internal-linking` to fix orphan money pages"* |
 | [`domain-migration`](seo/domain-migration/SKILL.md) | A rebrand or subdomain-to-subfolder move: full URL and backlink inventory, 1-hop `301` config, `scripts/verify-redirects.sh`, and backlink update emails | *"Run `domain-migration` to move `blog.acme.com` into `acme.com/blog`"* |
 | [`seo-title-optimization`](seo/seo-title-optimization/SKILL.md) | Title tag, frontmatter `title`, and H1 rewrites checked against the live SERP and truncation limits | *"Audit every page title in `app/` and `content/blog/` for CTR and truncation"* |
+| [`on-page`](seo/on-page/SKILL.md) | Combined technical + on-page SEO check that ships structural fixes: SSR HTML, indexability, title, H1, 120w lead, Q&A H2s, HTML `<table>`, site focus, and AI citation readiness | *"Run `/on-page` on `/pricing` and our top posts, and ship the table + H2 fixes"* |
 | [`blog-refresher`](seo/blog-refresher/SKILL.md) | A refresh of a slipping post: compares it with the current top 10 and rewrites the weak sections in your voice | *"Use `blog-refresher` on `content/blog/best-crm.mdx`"* |
 | [`block-ai-scrapers`](seo/block-ai-scrapers/SKILL.md) | A bot firewall that stops AI agents, `curl`, and headless scrapers from burning API and DB credits, keeps verified Googlebot indexing, and points blocked agents at your product | *"Add `block-ai-scrapers` to protect our `/directory` routes without hurting Googlebot"* |
 
