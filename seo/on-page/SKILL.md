@@ -46,7 +46,7 @@ Check every item against the primary search query:
 
 ## Workflow
 
-1. **Inspect first:** Read the target route/component/MDX file (and live HTML or GSC query data if available). Do not guess whether a table or H2 already exists inside a child component.
+1. **Inspect first:** Read the target route/component/MDX file and live HTML. When Google Search Console is connected (via the `google-search-console` skill / `https://linkdr.com/mcp`), call `linkdr_query_my_gsc` for this URL first to see real impressions, CTR, average position, and top queries before rewriting. Do not guess whether a table or H2 already exists inside a child component.
 2. **Score Technical + On-Page:** Produce a tight pass/fail scorecard (max 10 rows).
 3. **Skip cosmetic churn:** If the page already passes every structural and technical check, say so and stop. Do not make <30-word wording tweaks just to touch the file.
 4. **Ship the real fix:** Apply technical + structural upgrades (`title`, `h1`, lead, `h2`s, SSR `<table>`, visible Q&A), never fabricate stats or prices, and avoid em dashes.
