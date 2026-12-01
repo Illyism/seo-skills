@@ -1,7 +1,7 @@
 {
   "name": "seo-skills",
-  "version": "1.4.0",
-  "description": "31 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex, and other AI agents: technical SEO, Ahrefs and DataForSEO research, AI search (GEO), link building, directories, content, and copywriting.",
+  "version": "1.5.0",
+  "description": "32 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex, and other AI agents: technical SEO, Google Search Console, Ahrefs and DataForSEO research, AI search (GEO), link building, directories, content, and copywriting.",
   "author": {
     "name": "Ilias Ism",
     "url": "https://il.ly"
@@ -28,7 +28,6 @@
     "./marketing",
     "./copywriting"
   ],
-  "mcpServers": "./.mcp.json",
   "category": "marketing",
   "tags": [
     "seo",

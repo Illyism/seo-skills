@@ -1,7 +1,7 @@
 <h1 align="center">SEO Skills for Claude Code, Cursor &amp; AI Agents</h1>
 
 <p align="center">
-  <strong>31 open-source <code>SKILL.md</code> workflows that end in a merged PR or a file in your repo, not an audit PDF.</strong>
+  <strong>32 open-source <code>SKILL.md</code> workflows that end in a merged PR or a file in your repo, not an audit PDF.</strong>
 </p>
 
 <p align="center">
@@ -14,10 +14,10 @@
 <p align="center">
   <a href="https://il.ly/skills">Web catalog</a> ·
   <a href="#install">Install</a> ·
-  <a href="#all-31-seo-skills">Skills</a> ·
+  <a href="#all-32-seo-skills">Skills</a> ·
   <a href="#end-to-end-seo-workflows">Workflows</a> ·
   <a href="#live-seo-data-via-mcp-servers">MCP servers</a> ·
-  <a href="#sponsors">Sponsors</a> ·
+  <a href="#built-by-ilias">Built by Ilias</a> ·
   <a href="#faq">FAQ</a>
 </p>
 
@@ -26,7 +26,7 @@
 ## Install
 
 ```bash
-# All 31 skills
+# All 32 skills
 npx skills add Illyism/seo-skills
 
 # One skill
@@ -56,12 +56,13 @@ Most SEO prompt packs produce checklists and health scores. Each skill here ends
 
 ![Outputs shipped by the skills: a robots.ts crawler fix, a seo/kb/proof folder, a competitor /vs/ pricing page, and ChatGPT and Perplexity citations](assets/seo-skills-output-engine.webp)
 
-## All 31 SEO skills
+## All 32 SEO skills
 
 ### Technical, research, and on-page
 
 | Skill | What it ships | Example prompt |
 | --- | --- | --- |
+| [`google-search-console`](seo/google-search-console/SKILL.md) | 1-click free hosted GSC MCP (`https://linkdr.com/mcp`, no GCP or JSON keys): striking-distance PRs, breakout & AI fan-out mining, CTR leak rewrites, cannibalization merges, and live URL Inspection | *"Connect `google-search-console`, pull our pos 5-20 pages, and open a PR for the top 3 wins"* |
 | [`seo-autopilot`](seo/seo-autopilot/SKILL.md) | A daily SEO agent for your repo with state in `seo/`: health checks, fact checks against recent commits, page-2 pushes, competitor sitemap diffs, a monthly keyword map | *"Run `seo-autopilot` on this repo and open a PR with today's top fix"* |
 | [`seo-roast`](seo/seo-roast/SKILL.md) | A blunt teardown that fixes crawl, `robots.txt`, programmatic, layout, and AI-visibility blockers in a PR, then writes `seo/roast-roadmap.md` ordered by revenue | *"Run `seo-roast` on our repo and fix the fatal blockers in a PR"* |
 | [`blitz-seo`](seo/blitz-seo/SKILL.md) | A 30-day sprint plan to rank one page for one money keyword | *"Run a 30-day `blitz-seo` sprint to push `/pricing` from #14 to the top 3"* |
@@ -84,7 +85,7 @@ Most SEO prompt packs produce checklists and health scores. Each skill here ends
 | [`aiseotracker`](seo/aiseotracker/SKILL.md) | MCP setup for [AI SEO Tracker](https://aiseotracker.com): mentions, citations, and competitors across ChatGPT, Perplexity, Gemini, Copilot, and AI Overviews | *"Connect `aiseotracker` and check how ChatGPT and Perplexity rank our domain"* |
 | [`ai-seo-report`](seo/ai-seo-report/SKILL.md) | A short AI visibility brief from live scans: who gets cited, what changed, what to do | *"Give me this week's `ai-seo-report` and tell me why competitors beat us in ChatGPT"* |
 | [`content-coverage`](seo/content-coverage/SKILL.md) | A content plan and drafts for the prompt clusters where competitors get cited and you don't | *"Run `content-coverage` for our missing Perplexity and ChatGPT prompts"* |
-| [`reddit-serp`](seo/reddit-serp/SKILL.md) | A queue (`seo/reddit-serp-queue.md`) of unlocked Reddit threads that rank on page 1 or get cited by AI, with replies written to survive moderation | *"Run `reddit-serp` for our category and draft replies"* |
+| [`reddit-serp`](seo/reddit-serp/SKILL.md) | A queue (`seo/reddit-serp-queue.md`) of unlocked Reddit threads that rank on page 1 or get cited by AI, with replies that follow subreddit rules | *"Run `reddit-serp` for our category and draft replies"* |
 
 ### Links and directories
 
@@ -122,35 +123,36 @@ The skills chain. Six that work well:
 
 1. **Ship a post with first-hand proof.** `dataforseo-serp` (cluster and check intent) → `proof-kb` (add your benchmarks) → `seo-blog-images` → `unslop-seo` → `internal-linking` → `parasite-and-pr`.
 2. **Win buyers leaving a competitor.** `ahrefs-research` (diff their top pages) → `vs-and-alternatives` → `reddit-serp` → `honest-link-outreach`.
-3. **Push a page-2 URL into the top 3.** `seo-title-optimization` → `blog-refresher` → `intro` → `linkdr` (2-4 DR 40+ links at the refreshed URL).
+3. **Push a page-2 URL into the top 3.** `google-search-console` (find pos 5-20 pages) → `seo-title-optimization` → `blog-refresher` → `intro` → `linkdr` (2-4 DR 40+ links at the refreshed URL).
 4. **Get cited by ChatGPT, Perplexity, and AI Overviews.** `customer-journey` → `aiseotracker` → `ai-seo-report` → `content-coverage`.
 5. **Launch from DR 0.** `understand-customers` → `blitz-copy` → `directory-submissions` and `awesome-tools` → `blitz-seo`.
 6. **Daily repo SEO.** Run `seo-autopilot` on a schedule so the agent checks site health, verifies claims against recent commits, and opens PRs. Add `diff-marketing` weekly to turn shipped code into posts.
 
 ## Live SEO data via MCP servers
 
-A skill is the method. An [MCP](https://modelcontextprotocol.io) server gives the agent live data to run it on. Three are preconfigured in [`.mcp.json`](.mcp.json):
+A skill is the method. An [MCP](https://modelcontextprotocol.io) server gives the agent live data to run it on. All MCP servers are optional and nothing is auto-connected on install. Add only the endpoints you use:
 
 | Server | Endpoint | What it gives the agent |
 | --- | --- | --- |
+| [LinkDR](https://linkdr.com/gsc) | `https://linkdr.com/mcp` | 4 free read-only Google Search Console tools (Search Analytics, URL Inspection, sitemaps), plus LinkDR project and browser checkout quote tools (never charges a card) |
 | [AI SEO Tracker](https://aiseotracker.com) | `https://aiseotracker.com/api/agent/mcp` ([repo](https://github.com/Illyism/aiseotracker-mcp)) | Prompt rankings, cited URLs, and competitor share across ChatGPT, Perplexity, Gemini, Copilot, and AI Overviews |
 | [Scribiz](https://scribiz.com) | `https://scribiz.com/mcp` | Transcripts with speakers, on-screen text, summaries, and chapters |
 | [Awesome Tools](https://awesome.tools) | `https://awesome.tools/mcp` ([repo](https://github.com/Illyism/awesome-tools-mcp)) | Tool search, directory submissions, and backlink verification |
 
-Related, not in `.mcp.json`: the [LinkDR agent skill](https://linkdr.com/SKILL.md) plans backlink orders and returns one checkout link, and the [GenPPT MCP](https://github.com/Illyism/genppt-mcp) turns an audit or roadmap into a `.pptx` or PDF deck.
+Connect your Google account once at [linkdr.com/gsc](https://linkdr.com/gsc) to pick the sites you want to query with the free LinkDR Search Console tools. Any free LinkDR account also includes the 850+ directories list at [linkdr.com/resources/directories](https://linkdr.com/resources/directories). You can also pair these skills with the [GenPPT MCP](https://github.com/Illyism/genppt-mcp) to turn an audit or roadmap into a `.pptx` or PDF deck.
 
 ## Companion resources
 
 - [71-point SEO launch checklist](https://il.ly/growth): free pass/fail checks, each with a test command, plus a 50-directory launch tracker.
 - [850+ startup, AI tool, and MCP directories](https://linkdr.com/resources/directories): filter by DR, traffic, price, and link type, with submit URLs.
 
-## Sponsors
+## Built by Ilias
 
-MIT-licensed and maintained by [Ilias Ism](https://il.ly), supported by these products:
+MIT-licensed and maintained by [Ilias Ism](https://il.ly). These are my own products that pair with the skills:
 
 | Product | What it does |
 | --- | --- |
-| [LinkDR](https://linkdr.com) | Managed backlinks at DR 30-60+. You can approve every publisher site before placement. 15% off monthly plans. |
+| [LinkDR](https://linkdr.com) | Editorial link building on vetted, traffic-verified sites at DR 30-60+ (no PBNs or link farms). Optional pre-approval before placement. 5% off monthly plans. |
 | [AI SEO Tracker](https://aiseotracker.com) | Tracks whether ChatGPT, Perplexity, Gemini, Copilot, and AI Overviews cite your brand, and which competitor pages they cite instead. |
 | [GenPPT](https://genppt.com) | Turns notes, reports, and PDFs into editable PowerPoint and Google Slides decks. |
 | [Scribiz](https://scribiz.com) | Transcribes video and audio with speaker labels, on-screen text, and chapters. Web, macOS, Android, CLI. |
