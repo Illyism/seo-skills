@@ -189,7 +189,7 @@ Usage in MDX, with `VideoObject` JSON-LD whose `hasPart` mirrors the chapters:
   "name": "How to Set Up DMARC, SPF, and DKIM in Cloudflare",
   "description": "Set up DMARC, SPF, and DKIM in Cloudflare in 8 minutes and fix deliverability.",
   "thumbnailUrl": "https://i.ytimg.com/vi/VIDEO_ID/maxresdefault.jpg",
-  "uploadDate": "2026-11-12T09:00:00+07:00",
+  "uploadDate": "2026-11-12T09:00:00Z",
   "duration": "PT8M14S",
   "embedUrl": "https://www.youtube.com/embed/VIDEO_ID",
   "hasPart": [
