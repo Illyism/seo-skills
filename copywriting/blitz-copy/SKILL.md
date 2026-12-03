@@ -72,7 +72,7 @@ Use 2-3 per piece:
 
 > Before: "AI Link Building Tool. Find backlinks for your website."
 >
-> After: "Still Paying $5K/Month for Shady Backlinks? LinkDR automates high-quality placements, for $100 each. No agencies. No retainers."
+> After: "Still Paying $5K/Month for Agency Backlinks? LinkDR automates high-quality placements, for $100 each. No agencies. No retainers."
 
 **AISEOTracker**
 
