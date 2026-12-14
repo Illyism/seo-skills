@@ -1,12 +1,17 @@
 {
   "name": "illyism-seo-skills",
-  "version": "1.5.2",
+  "displayName": "Illyism SEO Skills",
+  "version": "1.5.3",
   "description": "32 free open-source AI SEO skills (SKILL.md) for Claude Code, Cursor, Codex, and Antigravity: technical and on-page SEO, Google Search Console, Ahrefs and DataForSEO research, AI search (GEO/AEO), link building, directories, content, and copywriting.",
   "author": {
     "name": "Ilias Ism",
     "url": "https://il.ly"
   },
   "homepage": "https://il.ly/skills",
+  "documentationUrl": "https://il.ly/skills",
+  "supportUrl": "https://github.com/Illyism/seo-skills/issues",
+  "privacyPolicyUrl": "https://il.ly/privacy",
+  "termsOfServiceUrl": "https://il.ly/terms",
   "repository": "https://github.com/Illyism/seo-skills",
   "license": "MIT",
   "keywords": [
