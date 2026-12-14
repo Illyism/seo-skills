@@ -75,10 +75,11 @@ const { values: a } = parseArgs({
     out: { type: "string" },
     quality: { type: "string", default: "82" },
     model: { type: "string", default: "google/gemini-2.5-flash-image" },
+    "api-key": { type: "string" },
   },
 });
 if (!a.out || (!a.prompt && !a.input)) {
-  console.error("Usage: --prompt <text> | --input <file>, plus --out <path.webp|.jpg>");
+  console.error("Usage: --prompt <text> --api-key <key> | --input <file>, plus --out <path.webp|.jpg>");
   process.exit(1);
 }
 
@@ -86,14 +87,15 @@ let raw;
 if (a.input) {
   raw = await fs.readFile(a.input);
 } else {
-  if (!process.env.OPENROUTER_API_KEY) {
-    console.error("OPENROUTER_API_KEY is not set");
+  const apiKey = a["api-key"];
+  if (!apiKey) {
+    console.error("Pass --api-key YOUR_OPENROUTER_API_KEY (or use --input with a local PNG)");
     process.exit(1);
   }
   const res = await fetch("https://openrouter.ai/api/v1/chat/completions", {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`,
+      Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
@@ -125,12 +127,12 @@ console.log(`${a.out} ${width}x${height} ${Math.round(buf.length / 1024)} KB`);
 
 Install `sharp` with the repo's package manager: `pnpm add -D sharp` (`pnpm-lock.yaml`), `bun add -d sharp` (`bun.lock`), `yarn add -D sharp` (`yarn.lock`), else `npm i -D sharp`. If the repo has no `package.json` (Hugo, Jekyll), put the script in `/tmp/seo-image/`, run `npm init -y && npm i sharp` there, and pass absolute `--out` paths, so the repo gains no Node tooling it does not use.
 
-If `OPENROUTER_API_KEY` is missing, generate with the agent's built-in image tool, save the PNG to `/tmp/`, and run the script in `--input` mode.
+If you do not have an OpenRouter API key, generate with the agent's built-in image tool, save the PNG to `/tmp/`, and run the script in `--input` mode.
 
 ### Path A: generate
 
 ```bash
-node scripts/seo-image.mjs --prompt "<prompt from Step 2>" --out public/blog/<slug>/<keyword-name>.webp
+node scripts/seo-image.mjs --api-key YOUR_OPENROUTER_API_KEY --prompt "<prompt from Step 2>" --out public/blog/<slug>/<keyword-name>.webp
 ```
 
 Use `.jpg` for the cover when the site's OG pipeline rejects WebP; use `.webp` everywhere else.

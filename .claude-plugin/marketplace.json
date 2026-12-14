@@ -7,11 +7,11 @@
   },
   "metadata": {
     "description": "32 free open-source AI SEO skills for Claude Code, Cursor, Codex, and Antigravity: technical and on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO, backlinks, and content workflows.",
-    "version": "1.5.1"
+    "version": "1.5.2"
   },
   "plugins": [
     {
-      "name": "seo-skills",
+      "name": "illyism-seo-skills",
       "source": "./",
       "description": "32 free open-source AI SEO skills (SKILL.md) that ship merged PRs, technical and on-page fixes, Google Search Console wins, GEO/AEO pages, and backlink plans.",
       "author": {

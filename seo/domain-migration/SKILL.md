@@ -149,7 +149,7 @@ Both `listen 80` and `listen 443` answer directly with the final destination, so
 
 ### Ship `scripts/verify-redirects.sh`
 
-Copy `scripts/verify-redirects.sh` from this skill folder into the repo (full source below) and `chmod +x` it.
+Create `scripts/verify-redirects.sh` in the target repo from the template below and `chmod +x` it.
 
 ```bash
 #!/usr/bin/env bash

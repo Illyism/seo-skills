@@ -45,21 +45,21 @@ npx skills add Illyism/seo-skills --list
 Inside Claude Code (2.1.275+), install directly from this GitHub marketplace:
 
 ```text
-/plugin install seo-skills --marketplace Illyism/seo-skills
+/plugin install illyism-seo-skills --marketplace Illyism/seo-skills
 ```
 
 Or add the marketplace once, then install:
 
 ```text
 /plugin marketplace add Illyism/seo-skills
-/plugin install seo-skills@illyism-seo-skills
+/plugin install illyism-seo-skills@illyism-seo-skills
 ```
 
 Each skill is a folder with one Markdown `SKILL.md` that follows the [Agent Skills specification](https://agentskills.io). The agent reads only the `name` and `description` at startup and opens the full file when your prompt matches.
 
 | AI Agent / Tool | Where `SKILL.md` lives | Install command |
 | --- | --- | --- |
-| Claude Code (plugin) | Claude Code plugin registry | `/plugin install seo-skills --marketplace Illyism/seo-skills` |
+| Claude Code (plugin) | Claude Code plugin registry | `/plugin install illyism-seo-skills --marketplace Illyism/seo-skills` |
 | Claude Code (project / user) | `.claude/skills/` or `~/.claude/skills/` | `npx skills add Illyism/seo-skills -a claude-code` |
 | Cursor | `.cursor/skills/` or `.agents/skills/` | `npx skills add Illyism/seo-skills -a cursor` |
 | Codex, Antigravity, OpenCode, Windsurf, Cline, Roo Code | `.agents/skills/` or `~/.agents/skills/` | `npx skills add Illyism/seo-skills` |
@@ -196,7 +196,7 @@ An AI SEO skill is a folder with a `SKILL.md` file: repeatable instructions, ver
 
 ### How do I install Claude SEO skills in Claude Code, Cursor, Codex, or Antigravity?
 
-Run `npx skills add Illyism/seo-skills` in your project or globally to install all 32 skills across Claude Code, Cursor, Codex, Antigravity, OpenCode, and Windsurf. In Claude Code (2.1.275+), you can also run `/plugin install seo-skills --marketplace Illyism/seo-skills`. The agent loads a skill automatically when your prompt matches its description, or you can invoke it by name: *"Use `on-page` on `/pricing`"* or *"Use `blog-refresher` on `content/blog/post.mdx`"*.
+Run `npx skills add Illyism/seo-skills` in your project or globally to install all 32 skills across Claude Code, Cursor, Codex, Antigravity, OpenCode, and Windsurf. In Claude Code (2.1.275+), you can also run `/plugin install illyism-seo-skills --marketplace Illyism/seo-skills`. The agent loads a skill automatically when your prompt matches its description, or you can invoke it by name: *"Use `on-page` on `/pricing`"* or *"Use `blog-refresher` on `content/blog/post.mdx`"*.
 
 ### Are these AI SEO skills free and open source?
 

@@ -28,7 +28,7 @@ SITE URL:    production origin, to normalize absolute links
 
 ## Step 1: Build the internal link graph
 
-Copy `scripts/internal-link-graph.mjs` from this skill folder into the repo's `scripts/` (full source below) and run it from the repo root. Adjust `routeOf()` if the repo maps files to URLs differently.
+Create `scripts/internal-link-graph.mjs` in the target repo's `scripts/` folder from the template below and run it from the repo root. Adjust `routeOf()` if the repo maps files to URLs differently.
 
 ```js
 #!/usr/bin/env node

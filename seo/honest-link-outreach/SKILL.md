@@ -17,7 +17,7 @@ Before drafting anything, lock the exact URL (and section) where the link belong
 
 **How to find the page:**
 
-1. If `AHREFS_API_KEY` is set or the `ahrefs-research` skill is installed, pull `site-explorer/top-pages` for the domain sorted by `sum_traffic:desc`. Otherwise search `site:<domain> (inurl:blog OR inurl:guides OR inurl:docs OR inurl:resources) <category keyword>`.
+1. If Ahrefs MCP or the `ahrefs-research` skill is configured, pull `site-explorer/top-pages` for the domain sorted by `sum_traffic:desc`. Otherwise search `site:<domain> (inurl:blog OR inurl:guides OR inurl:docs OR inurl:resources) <category keyword>`.
 2. Keep only articles, tutorials, docs, or listicles where the product solves a specific step in the reader's task.
 3. Apply the gate:
 

@@ -18,8 +18,8 @@ Ahrefs data is only worth the API units if it ends as a file in the repo. Every 
 ```
 Is an Ahrefs tool in your tool list (names mirror v3 paths, e.g. site-explorer-top-pages)?
 ├── Yes → use the MCP tools. Same params as the REST calls below.
-└── No → is $AHREFS_API_KEY set? (run: test -n "$AHREFS_API_KEY" && echo set)
-    ├── Yes → use the `ahrefs` shell helper below (REST v3).
+└── No → does the user have an Ahrefs API v3 key?
+    ├── Yes → ask the user to run the `ahrefs` REST v3 helper below with their key.
     └── No → CSV fallback:
         1. Ask the user to export the matching Ahrefs report as CSV (UTF-8).
         2. Save to seo/data/ahrefs/<report>-<domain>.csv
@@ -38,7 +38,7 @@ ahrefs() { # usage: ahrefs <endpoint> key=value ...
   local ep="$1"; shift
   local args=(); for kv in "$@"; do args+=(--data-urlencode "$kv"); done
   curl -sS --get "https://api.ahrefs.com/v3/$ep" \
-    -H "Authorization: Bearer $AHREFS_API_KEY" \
+    -H "Authorization: Bearer YOUR_AHREFS_API_KEY" \
     -H "Accept: application/json" "${args[@]}"
 }
 mkdir -p seo/data/ahrefs

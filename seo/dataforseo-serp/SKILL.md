@@ -18,8 +18,8 @@ The live SERP is the only ground truth for what Google wants on a query. Embeddi
 ```
 Are DataForSEO tools in your tool list (serp, keywords_data, ai_optimization)?
 ├── Yes → use the MCP tools with the same payloads as the REST calls below.
-└── No → are $DATAFORSEO_LOGIN and $DATAFORSEO_PASSWORD set?
-    ├── Yes → use the `dfs` shell helper below (REST v3, Basic Auth).
+└── No → does the user have DataForSEO REST v3 credentials?
+    ├── Yes → use the `dfs` REST v3 helper below with the user's Basic Auth credentials.
     └── No → how many queries?
         ├── < 10 → live web search fallback. Record the Top-10 URLs per query by hand,
         │          tag every row source=websearch, and skip CPC-based filters.
@@ -32,7 +32,7 @@ Why the 10-query cap: web search results are personalized and unstable, which is
 
 ```bash
 dfs() { # usage: dfs <endpoint> '<json array payload>'
-  curl -sS -u "$DATAFORSEO_LOGIN:$DATAFORSEO_PASSWORD" \
+  curl -sS -u "YOUR_DATAFORSEO_LOGIN:YOUR_DATAFORSEO_PASSWORD" \
     -H 'Content-Type: application/json' -X POST \
     "https://api.dataforseo.com/v3/$1" -d "$2"
 }

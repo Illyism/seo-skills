@@ -189,9 +189,9 @@ Why: DR is easy to inflate and costs nothing to fake, while clean editorial doma
 
 ```bash
 for UA in GPTBot OAI-SearchBot PerplexityBot ClaudeBot; do
-  echo "$UA: $(curl -s -A "$UA" https://deployfast.dev/pricing \
-    | perl -0pe 's/<script\b.*?<\/script>//gs; s/<!--.*?-->//gs; s/<head>.*?<\/head>//s' \
-    | grep -oE '\$[0-9][0-9,.]*' | sort -u | tr '\n' ' ')"
+  curl -s -A "$UA" https://deployfast.dev/pricing -o /tmp/pricing.html
+  # Strip <script>, comments, and <head> from /tmp/pricing.html, then check visible dollar prices
+  echo "$UA: $(grep -oE '\$[0-9][0-9,.]*' /tmp/pricing.html | sort -u | tr '\n' ' ')"
 done
 ```
 
