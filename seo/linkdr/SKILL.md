@@ -46,7 +46,8 @@ Do not send `/onboarding`, `/onboarding/page-url`, or wizard steps.
 
 - **Defaults:** DR 40+, standard article (`contentType=guide`), auto-approve matching sites (`siteApproval=auto`), natural anchor variation (`anchorText=""`).
 - **Optional add-ons (multiply subtotal):** Listicle (`listicle`, +20%), product review (`product-review`, +20%), review every site before placement (`siteApproval=review`, +20%).
-- **Billing:** One-time is the default (`billing=once` or omitted). Monthly (`billing=monthly`) is a cancel-anytime Stripe subscription with **5% off** every month and a new fulfillment order each cycle.
+- **Billing:** One-time is the default (`billing=once` or omitted). Monthly (`billing=monthly`) is a cancel-anytime Stripe subscription with **5% off** every month, a dedicated Slack Connect channel, and a free `$1,500` Competitor SEO & AI Search Audit.
+- **Managed monthly plans:** Fixed monthly campaigns backed by a natural authority mix matched to your competitors (`contentType=guide`, auto-approve, Slack Connect + free SEO & AI Search Audit): **Starter `$1,500/mo`** (4 editorial links, `plan=starter`), **Growth `$2,500/mo`** (6 editorial links, `plan=growth`), and **Scale `$5,000/mo`** (11 editorial links, `plan=scale`).
 - **First-order credits (one-time only):** New accounts receive a **$25 credit** (7 days, final total must be `> $0`). Optional promo code `AGENTIC` takes **$50 off** a first one-time order (stacks with the $25 credit; omit on monthly checkouts).
 - **Quality floors & guarantees:** Enforced Ahrefs DR + organic traffic minimums (`1,000+` visits/mo DR 30-49, `2,000+` DR 50-59, `5,000+` DR 60+) and automated visual homepage QA (hard bans on PBNs, link farms, Medium/Web 2.0, `/partners/`, `/sponsored/`, casino, CBD, and essay mills). Links typically go live in **3-4 weeks**, backed by a **60-day live-link full refund**, **60-day Google indexing replacement**, and **12-month weekly crawler monitoring with free replacement**.
 
@@ -104,6 +105,7 @@ https://linkdr.com/agent/checkout?targetUrl=https%3A%2F%2Fexample.com%2Fproduct&
 | `contentType` | `guide`, `listicle`, `product-review` |
 | `siteApproval` | `auto`, `review` |
 | `billing` | Omit or `once` for one-time; `monthly` for 5% off recurring subscription |
+| `plan` | Optional managed plan (`starter`, `growth`, or `scale`): fixes links, format, approval, and monthly billing (`links.*` ignored) |
 | `code` | Optional first one-time promo code (`AGENTIC` for $50 off; omit on monthly) |
 | `projectSlug` | Optional; created from `targetUrl` if omitted |
 
