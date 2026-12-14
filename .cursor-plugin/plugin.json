@@ -1,7 +1,7 @@
 {
   "name": "seo-skills",
-  "version": "1.5.0",
-  "description": "32 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex, and other AI agents: technical SEO, Google Search Console, Ahrefs and DataForSEO research, AI search (GEO), link building, directories, content, and copywriting.",
+  "version": "1.5.1",
+  "description": "32 free open-source AI SEO skills (SKILL.md) for Claude Code, Cursor, Codex, and Antigravity: technical and on-page SEO, Google Search Console, Ahrefs and DataForSEO research, AI search (GEO/AEO), link building, directories, content, and copywriting.",
   "author": {
     "name": "Ilias Ism",
     "url": "https://il.ly"
@@ -12,15 +12,22 @@
   "keywords": [
     "seo",
     "seo-skills",
-    "geo",
+    "claude-seo",
     "ai-seo",
+    "technical-seo",
+    "on-page-seo",
+    "geo",
+    "aeo",
+    "google-search-console",
     "link-building",
     "directory-submissions",
     "content-marketing",
     "copywriting",
     "skills",
     "claude-code",
-    "cursor"
+    "cursor",
+    "codex",
+    "antigravity"
   ],
   "skills": [
     "./seo",
@@ -32,11 +39,13 @@
   "tags": [
     "seo",
     "geo",
+    "aeo",
+    "google-search-console",
     "backlinks",
     "directories",
     "content",
     "skills",
     "mcp"
   ],
-  "logo": "https://il.ly/images/skills/seo-skills-claude-code-cursor-codex-cover.jpg"
+  "logo": "https://il.ly/images/skills/seo-skills-claude-code-cursor-codex-cover-v2.jpg"
 }

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "illyism-seo-skills",
+  "owner": {
+    "name": "Ilias Ism",
+    "url": "https://il.ly"
+  },
+  "metadata": {
+    "description": "32 free open-source AI SEO skills for Claude Code, Cursor, Codex, and Antigravity: technical and on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO, backlinks, and content workflows.",
+    "version": "1.5.1"
+  },
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "source": "./",
+      "description": "32 free open-source AI SEO skills (SKILL.md) that ship merged PRs, technical and on-page fixes, Google Search Console wins, GEO/AEO pages, and backlink plans.",
+      "author": {
+        "name": "Ilias Ism",
+        "url": "https://il.ly"
+      },
+      "homepage": "https://il.ly/skills",
+      "repository": "https://github.com/Illyism/seo-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": [
+        "seo",
+        "seo-skills",
+        "claude-seo",
+        "ai-seo",
+        "technical-seo",
+        "on-page-seo",
+        "geo",
+        "aeo",
+        "google-search-console",
+        "link-building",
+        "claude-code",
+        "cursor",
+        "codex",
+        "antigravity"
+      ]
+    }
+  ]
+}

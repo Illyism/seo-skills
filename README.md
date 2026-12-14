@@ -1,7 +1,7 @@
-<h1 align="center">SEO Skills for Claude Code, Cursor &amp; AI Agents</h1>
+<h1 align="center">SEO Skills for Claude Code, Cursor, Codex &amp; AI Agents</h1>
 
 <p align="center">
-  <strong>32 open-source <code>SKILL.md</code> workflows that end in a merged PR or a file in your repo, not an audit PDF.</strong>
+  <strong>32 free, open-source AI SEO skills (<code>SKILL.md</code>) that end in a merged PR or a file in your repo, not an audit PDF.</strong>
 </p>
 
 <p align="center">
@@ -13,50 +13,78 @@
 
 <p align="center">
   <a href="https://il.ly/skills">Web catalog</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#all-32-seo-skills">Skills</a> ·
-  <a href="#end-to-end-seo-workflows">Workflows</a> ·
-  <a href="#live-seo-data-via-mcp-servers">MCP servers</a> ·
+  <a href="#how-to-install-seo-skills">Install</a> ·
+  <a href="#all-32-open-source-seo-skills">Skills</a> ·
+  <a href="#end-to-end-seo-and-geo-workflows">Workflows</a> ·
+  <a href="#free-google-search-console-and-live-seo-mcp-servers">MCP servers</a> ·
   <a href="#built-by-ilias">Built by Ilias</a> ·
-  <a href="#faq">FAQ</a>
+  <a href="#frequently-asked-questions-about-ai-seo-skills">FAQ</a>
 </p>
+
+**Illyism/seo-skills** is a free, MIT-licensed collection of **32 AI SEO skills (`SKILL.md`)** for **Claude Code, Cursor, Codex, Antigravity, OpenCode, Windsurf, ChatGPT, and Claude.ai**. Each skill teaches your coding agent one repeatable SEO or AI search (GEO/AEO) workflow: technical and on-page SEO audits, Google Search Console striking-distance wins, keyword clustering and SERP research with Ahrefs and DataForSEO, internal linking, competitor `/vs/` pages, editorial link building, and content refreshes grounded in your own proof. Instead of exporting static checklists, every workflow ends in a clean diff, a new route, or a ready-to-merge pull request.
 
 ![Terminal install of Illyism/seo-skills, a merged pull request that unblocks Bing and AI crawlers, and rising Google Search Console clicks](assets/seo-skills-hero.jpg)
 
-## Install
+## How to install SEO skills
+
+### Install via `npx skills` (Claude Code, Cursor, Codex, Antigravity, OpenCode, Windsurf)
 
 ```bash
-# All 32 skills
+# All 32 SEO skills
 npx skills add Illyism/seo-skills
 
 # One skill
 npx skills add Illyism/seo-skills --skill seo-autopilot
 
-# List what is available
+# List all available skills
 npx skills add Illyism/seo-skills --list
+```
+
+### Install as a native Claude Code plugin
+
+Inside Claude Code (2.1.275+), install directly from this GitHub marketplace:
+
+```text
+/plugin install seo-skills --marketplace Illyism/seo-skills
+```
+
+Or add the marketplace once, then install:
+
+```text
+/plugin marketplace add Illyism/seo-skills
+/plugin install seo-skills@illyism-seo-skills
 ```
 
 Each skill is a folder with one Markdown `SKILL.md` that follows the [Agent Skills specification](https://agentskills.io). The agent reads only the `name` and `description` at startup and opens the full file when your prompt matches.
 
-| Environment | Where `SKILL.md` lives | Install |
+| AI Agent / Tool | Where `SKILL.md` lives | Install command |
 | --- | --- | --- |
-| Claude Code | `.claude/skills/` or `~/.claude/skills/` | `npx skills add Illyism/seo-skills -a claude-code` |
+| Claude Code (plugin) | Claude Code plugin registry | `/plugin install seo-skills --marketplace Illyism/seo-skills` |
+| Claude Code (project / user) | `.claude/skills/` or `~/.claude/skills/` | `npx skills add Illyism/seo-skills -a claude-code` |
 | Cursor | `.cursor/skills/` or `.agents/skills/` | `npx skills add Illyism/seo-skills -a cursor` |
-| Codex, OpenCode, Windsurf, Cline, Roo Code | `.agents/skills/` | `npx skills add Illyism/seo-skills` |
+| Codex, Antigravity, OpenCode, Windsurf, Cline, Roo Code | `.agents/skills/` or `~/.agents/skills/` | `npx skills add Illyism/seo-skills` |
 | ChatGPT, Claude.ai, Perplexity, Grok | Paste the Markdown | Copy any skill from [il.ly/skills](https://il.ly/skills) |
 
-## What you get
+## Why AI SEO skills beat generic prompts and audit-only plugins
 
-Most SEO prompt packs produce checklists and health scores. Each skill here ends in something you can ship:
+Most SEO prompt packs and audit plugins stop at health scores and PDF checklists. Every skill in `Illyism/seo-skills` is built to ship directly inside your repository:
 
-- **Diffs you can merge:** rewritten titles and H1s, refreshed posts, `robots.txt` and bot rules, verified `301` maps, new `/vs/` routes.
-- **Proof in place of filler:** `proof-kb`, `seo-blog-images`, and `unslop-seo` swap generic copy for your own benchmarks, screenshots, and charts.
-- **One page at a time:** `blitz-seo` puts 30 days of fixes, internal links, and backlinks on a single money page.
-- **Google and AI search together:** map the prompts buyers ask ChatGPT, Perplexity, Gemini, and AI Overviews, track who gets cited, and ship pages for the prompts you are missing.
+| Dimension | Generic SEO prompts | Audit-only SEO plugins | Illyism/seo-skills (32 skills) |
+| --- | --- | --- | --- |
+| Primary output | Generic advice in chat | Audit scores and PDF/HTML reports | Merged PRs, route diffs, `robots.txt` fixes, MDX refreshes, `301` maps |
+| Live SEO data | None (hallucinated numbers) | Requires local API keys or Python setup | Optional 1-click free hosted GSC MCP (`linkdr.com/mcp`) + Ahrefs, DataForSEO, AI SEO Tracker |
+| Supported agents | Manual copy-paste | Usually Claude Code only | Claude Code, Cursor, Codex, Antigravity, OpenCode, Windsurf, ChatGPT, Claude.ai |
+| Content quality | Generic AI filler | Flags thin copy | `proof-kb`, `seo-blog-images`, and `unslop-seo` insert real benchmarks, charts, and screenshots |
+| AI search (GEO / AEO) | Vague tips | Basic `llms.txt` / score checks | Tracks citations in ChatGPT, Perplexity, Gemini, Copilot, and AI Overviews, then ships missing pages |
+
+- **Diffs you can merge:** rewritten titles and H1s, refreshed posts, SSR HTML and `<table>` upgrades, `robots.txt` and bot rules, verified `301` maps, new `/vs/` routes.
+- **First-hand proof in place of filler (E-E-A-T):** `proof-kb`, `seo-blog-images`, and `unslop-seo` replace generic copy with your own benchmarks, screenshots, and SVG charts.
+- **One money page at a time:** `blitz-seo` concentrates 30 days of on-page fixes, internal links, and backlinks onto one commercial URL.
+- **Google SEO and AI search (GEO/AEO) together:** map the prompts buyers ask ChatGPT, Perplexity, Gemini, and Google AI Overviews, track who gets cited, and ship pages for the prompts you are missing.
 
 ![Outputs shipped by the skills: a robots.ts crawler fix, a seo/kb/proof folder, a competitor /vs/ pricing page, and ChatGPT and Perplexity citations](assets/seo-skills-output-engine.webp)
 
-## All 32 SEO skills
+## All 32 open-source SEO skills
 
 ### Technical, research, and on-page
 
@@ -77,7 +105,7 @@ Most SEO prompt packs produce checklists and health scores. Each skill here ends
 | [`blog-refresher`](seo/blog-refresher/SKILL.md) | A refresh of a slipping post: compares it with the current top 10 and rewrites the weak sections in your voice | *"Use `blog-refresher` on `content/blog/best-crm.mdx`"* |
 | [`block-ai-scrapers`](seo/block-ai-scrapers/SKILL.md) | A bot firewall that stops AI agents, `curl`, and headless scrapers from burning API and DB credits, keeps verified Googlebot indexing, and points blocked agents at your product | *"Add `block-ai-scrapers` to protect our `/directory` routes without hurting Googlebot"* |
 
-### AI search (GEO)
+### AI search (GEO and AEO)
 
 | Skill | What it ships | Example prompt |
 | --- | --- | --- |
@@ -117,7 +145,7 @@ Most SEO prompt packs produce checklists and health scores. Each skill here ends
 
 For engineering skills (AI evals, Chrome Web Store releases), see [Illyism/dev-skills](https://github.com/Illyism/dev-skills).
 
-## End-to-end SEO workflows
+## End-to-end SEO and GEO workflows
 
 The skills chain. Six that work well:
 
@@ -128,7 +156,7 @@ The skills chain. Six that work well:
 5. **Launch from DR 0.** `understand-customers` → `blitz-copy` → `directory-submissions` and `awesome-tools` → `blitz-seo`.
 6. **Daily repo SEO.** Run `seo-autopilot` on a schedule so the agent checks site health, verifies claims against recent commits, and opens PRs. Add `diff-marketing` weekly to turn shipped code into posts.
 
-## Live SEO data via MCP servers
+## Free Google Search Console and live SEO MCP servers
 
 A skill is the method. An [MCP](https://modelcontextprotocol.io) server gives the agent live data to run it on. All MCP servers are optional and nothing is auto-connected on install. Add only the endpoints you use:
 
@@ -160,23 +188,35 @@ MIT-licensed and maintained by [Ilias Ism](https://il.ly). These are my own prod
 | [SEO Roast](https://seoroast.com) | A recorded 20-minute video teardown of your site with a 90-day plan. |
 | [XOutlier](https://xoutlier.com) | A free Chrome extension that finds outlier posts across 390,000+ creators on X. |
 
-## FAQ
+## Frequently asked questions about AI SEO skills
 
-### What are SEO skills for AI agents?
+### What are SEO skills for Claude Code and AI agents?
 
-A skill is a folder with a `SKILL.md` file: instructions, checks, and output templates that teach a coding agent (Claude Code, Cursor, Codex, OpenCode, Windsurf) one SEO job, such as a technical audit, a title rewrite, a content refresh, or a backlink plan.
+An AI SEO skill is a folder with a `SKILL.md` file: repeatable instructions, verification checks, and output templates that teach a coding agent (Claude Code, Cursor, Codex, Antigravity, OpenCode, Windsurf) one SEO job, such as a technical and on-page audit, a Google Search Console striking-distance PR, a title rewrite, a GEO/AEO content gap fill, or a backlink plan.
 
-### How do I use them in Claude Code or Cursor?
+### How do I install Claude SEO skills in Claude Code, Cursor, Codex, or Antigravity?
 
-Run `npx skills add Illyism/seo-skills` in your project, or globally. The agent loads a skill when your prompt matches its description. You can also name it: *"Use `blog-refresher` on `content/blog/post.mdx`"*.
+Run `npx skills add Illyism/seo-skills` in your project or globally to install all 32 skills across Claude Code, Cursor, Codex, Antigravity, OpenCode, and Windsurf. In Claude Code (2.1.275+), you can also run `/plugin install seo-skills --marketplace Illyism/seo-skills`. The agent loads a skill automatically when your prompt matches its description, or you can invoke it by name: *"Use `on-page` on `/pricing`"* or *"Use `blog-refresher` on `content/blog/post.mdx`"*.
 
-### Can I use them in ChatGPT, Claude.ai, or Perplexity?
+### Are these AI SEO skills free and open source?
 
-Yes. Open [il.ly/skills](https://il.ly/skills), pick a skill, and copy the prompt into the chat.
+Yes. All 32 `SKILL.md` workflows are MIT-licensed and free to use, fork, and modify for personal, SaaS, or agency sites. The hosted Google Search Console MCP at `https://linkdr.com/mcp` also provides 4 free read-only Search Console tools with no GCP project or JSON keys required. Paid third-party tools (Ahrefs, DataForSEO, AI SEO Tracker, LinkDR link campaigns) are strictly optional.
 
-### What is the difference between a skill and an MCP server?
+### How does Illyism/seo-skills differ from audit-only Claude SEO repos?
 
-A skill tells the agent how to do the job. An MCP server connects it to live data and actions: SERPs, AI citation scans, transcripts, checkouts. Most workflows here use both.
+Audit-only plugins crawl a URL and hand back a score or PDF report that you still have to implement. Every skill in `Illyism/seo-skills` works directly inside your codebase to ship concrete changes: SSR HTML and `<table>` fixes, `robots.txt` and `301` redirect maps, `/vs/` comparison routes, refreshed MDX posts backed by a `proof-kb`, and internal link PRs. It also supports Cursor, Codex, Antigravity, and other Agent Skills clients out of the box, not only Claude Code.
+
+### Which AI search engines do the GEO and AEO skills cover?
+
+The GEO/AEO workflows (`customer-journey`, `aiseotracker`, `ai-seo-report`, `content-coverage`, `reddit-serp`, and `on-page`) target citations and brand mentions across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Copilot.
+
+### Can I use these SEO skills in ChatGPT, Claude.ai, or Perplexity?
+
+Yes. Open [il.ly/skills](https://il.ly/skills), pick any skill, and copy the Markdown prompt directly into ChatGPT, Claude.ai, Perplexity, or Grok.
+
+### What is the difference between an SEO skill and an MCP server?
+
+A skill (`SKILL.md`) tells the agent how to execute the workflow and what files to ship. An MCP server connects the agent to live data and actions: Google Search Console queries, SERP rankings, AI citation scans, video transcripts, and directory submissions. Most workflows here work standalone and become stronger when paired with an MCP server.
 
 ## License
 
