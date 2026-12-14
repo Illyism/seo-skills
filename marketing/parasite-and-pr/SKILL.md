@@ -1,6 +1,6 @@
 ---
 name: parasite-and-pr
-description: Generate a ready-to-publish third-party syndication bundle (`marketing/distribution/<slug>/`) with a privacy-audited wire press release, a canonicalized Dev.to/Hashnode teardown, and an AI-crawler-optimized LinkedIn/parasite article. Use when distributing launch announcements, original data benchmarks, or "Best [Category] (2026)" and "[Competitor] Alternatives" articles across high-DR platforms and press-release wires to win fast Google rankings and ChatGPT/Perplexity citations.
+description: Generate a ready-to-publish third-party syndication bundle (`marketing/distribution/{slug}/`) with a privacy-audited wire press release, a canonicalized Dev.to/Hashnode teardown, and an AI-crawler-optimized LinkedIn/parasite article. Use when distributing launch announcements, original data benchmarks, or "Best [Category] (2026)" and "[Competitor] Alternatives" articles across high-DR platforms and press-release wires to win fast Google rankings and ChatGPT/Perplexity citations.
 metadata:
   author: illyism
   source: https://il.ly/skills/parasite-and-pr
