@@ -13,10 +13,10 @@ Use this skill when your requester wants their software listed on Awesome Tools.
 
 ## Choose a listing path
 
-- Free: keep a visible, regular link to https://awesome.tools on the homepage, or on a page the homepage links to. The page may link to at most 50 other sites. A free listing also needs domain rating 20, 30 referring domains, and 200 monthly visits or 100 keywords. Verify the page after submitting.
-- Featured Launch: 49 USD, one-time, reduced from 99 USD (save 50 USD), plus any applicable tax. It skips the backlink requirement and includes a permanent directory listing, a do-follow link, and featured directory placement.
-- Featured + Newsletter Sponsor: 149 USD, one-time, reduced from 249 USD (save 100 USD), plus any applicable tax. Includes everything in Featured Launch plus a Sponsored Pick slot in the Awesome Tools Newsletter and 30 days pinned in category top picks. Review the checkout on the returned listing page. The submission API does not charge or complete a payment.
-- Partner referrals (`?via=`): Directory aggregators, creators, and founders can share `https://awesome.tools/submit?via=<handle>` (see [Partners](https://awesome.tools/partners)) to earn 40% commission ($19.60 or $59.60) on referred paid listings.
+- Free: keep a visible, regular link to https://awesome.tools on the homepage, or on a page the homepage links to. The page may link to at most 50 other sites. A free listing also needs domain rating 20, 30 referring domains, and 200 monthly visits or 100 keywords (anti-spam quality bar). Verify the page after submitting.
+- Featured Launch: 149 USD, one-time, plus any applicable tax. Skips the backlink and domain minimums, goes live within 24 hours after product checks, and includes a permanent listing, featured badge, homepage spotlight, and category placement.
+- In-Depth Review + Blog Feature: 349 USD, one-time, plus any applicable tax. Includes everything in Featured Launch plus a hands-on editorial review and scorecard, 30 days pinned in category top picks (labeled Sponsored), and inclusion in relevant `/blog/*` guides. Review the checkout on the returned listing page. The submission API does not charge or complete a payment.
+- Partner referrals (`?via=`): Directory aggregators, creators, and founders can share `https://awesome.tools/submit?via=<handle>` (see [Partners](https://awesome.tools/partners)) to earn 40% commission ($59.60 on Featured Launch, $139.60 on In-Depth Review + Blog Feature) on referred paid listings.
 
 Only submit, publish a backlink, or pay when the requester has authorized that action. A budget brief is not permission to buy a listing or another service.
 

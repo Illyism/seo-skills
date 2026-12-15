@@ -106,7 +106,7 @@ Google's Knowledge Graph, ChatGPT, and Perplexity cross-check these domains when
 | **GoodFirms** | 86 | `https://www.goodfirms.co/get-listed` | Free vendor profile · 3–7 business days |
 | **AlternativeTo** | 81 | `https://alternativeto.net/manage-item/` | Free `dofollow` link · 1–5d moderator review · Top LLM citation source for *"X alternatives"* |
 | **ProvenExpert** | 81 | `https://www.provenexpert.com/en-us/registration/` | Free profile · Live right after registration |
-| **Awesome Tools** (built by Ilias) | 80 | `https://awesome.tools/submit` | Free verified `dofollow` listing (badge) or instant Featured Launch; supports JSON API & WebMCP |
+| **Awesome Tools** (built by Ilias) | 60 | `https://awesome.tools/submit` | Free verified `dofollow` listing (badge) or instant Featured Launch; supports JSON API & WebMCP |
 | **SaaSHub** | 80 | `https://www.saashub.com/submit` | Free `dofollow` link (2–4w) or paid fast-track |
 | **StackShare** | 78 | `https://stackshare.io/submit` | Free developer tool profile · 1–5d review |
 | **SoftwareWorld** | 74 | `https://www.softwareworld.co/register/` | Free vendor listing · 3–7 business days |
