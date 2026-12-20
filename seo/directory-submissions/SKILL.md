@@ -94,7 +94,7 @@ mcp-publisher login github
 mcp-publisher publish
 ```
 
-## Step 3: Work through the 5 waves (50 directories)
+## Step 3: Work through the 5 waves (50+ directories)
 
 ### Wave 1: Software review sites (do first)
 Google's Knowledge Graph, ChatGPT, and Perplexity cross-check these domains when users search *"best X"* or *"X alternatives"*:
@@ -128,6 +128,7 @@ Google's Knowledge Graph, ChatGPT, and Perplexity cross-check these domains when
 - **Fazier** (`https://fazier.com/submit` · DR 84), **Twelve Tools** (`https://twelve.tools/submit` · DR 83), **Findly.tools** (`https://findly.tools` · DR 82)
 - **Peerlist Launchpad** (`https://peerlist.io/user/projects/add-project` · DR 78), **BetaList** (`https://betalist.com/submit` · DR 77), **PeerPush** (`https://peerpush.com/submit` · DR 77)
 - **Uneed** (`https://www.uneed.best/submit-a-tool` · DR 77 · agent flow at `https://www.uneed.best/launch.txt`), **LaunchIgniter** (`https://launchigniter.com/submit` · DR 75), **DevHunt** (`https://devhunt.org/account/tools/new` · DR 68)
+- **TinyDebuts** (`https://tinydebuts.com/account/submit` · indie launches and major updates · free manual review without a badge, or immediate publication after badge verification (keep badge for 30 days); free links are nofollow. GitHub or email sign-in; optional $9 one-time dofollow or $27 one-time Featured for 30 days with custom dofollow link text. [Terms](https://tinydebuts.com/terms).)
 
 ### Wave 4: AI tool directories
 - **ShowMeBest.AI** (`https://showmebest.ai/submit` · DR 77), **Good AI Tools** (`https://goodaitools.com/submit` · DR 75), **AI Agents Directory** (`https://aiagentsdirectory.com/submit-agent` · DR 75)
