@@ -128,6 +128,7 @@ Google's Knowledge Graph, ChatGPT, and Perplexity cross-check these domains when
 - **Fazier** (`https://fazier.com/submit` · DR 84), **Twelve Tools** (`https://twelve.tools/submit` · DR 83), **Findly.tools** (`https://findly.tools` · DR 82)
 - **Peerlist Launchpad** (`https://peerlist.io/user/projects/add-project` · DR 78), **BetaList** (`https://betalist.com/submit` · DR 77), **PeerPush** (`https://peerpush.com/submit` · DR 77)
 - **Uneed** (`https://www.uneed.best/submit-a-tool` · DR 77 · agent flow at `https://www.uneed.best/launch.txt`), **LaunchIgniter** (`https://launchigniter.com/submit` · DR 75), **DevHunt** (`https://devhunt.org/account/tools/new` · DR 68)
+- **Tool Index** (`https://toolindex.net/submit` · DR 71 · free with a link back and about eight weeks wait, Fast Track $19.99 within 7 days · submit API and MCP server at `https://toolindex.net/developers`)
 
 ### Wave 4: AI tool directories
 - **ShowMeBest.AI** (`https://showmebest.ai/submit` · DR 77), **Good AI Tools** (`https://goodaitools.com/submit` · DR 75), **AI Agents Directory** (`https://aiagentsdirectory.com/submit-agent` · DR 75)
