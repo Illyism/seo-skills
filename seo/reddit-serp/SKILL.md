@@ -42,9 +42,16 @@ Which data source is connected?
 │       Keep reddit.com results with rank_absolute <= 10. Also read ai_overview references.
 ├── Ahrefs
 │   └── Organic keywords for reddit.com filtered by your keyword list, position <= 10
+├── Another SERP reader that returns numbered Google results
+│   └── Search each keyword and "[keyword] reddit". Keep reddit.com results with position <= 10.
+│       One example, over Apify MCP `call-actor`: khadinakbar/scrape-google-serp with `queries`,
+│       `countryCode: "US"`, `maxResultsPages: 1`, `rowMode: "result"`. 60 searches cost up to about
+│       USD 0.18. Show the cost, wait for a yes, and set `callOptions.maxTotalChargeUsd: 0.2`.
+│       Wait with `get-actor-run`, then read all rows with `get-dataset-items`. Free plan: 10 pages per run.
 └── Web search only
     └── Query: site:reddit.com "[keyword]"  and  "[keyword] reddit"
-        Cap at 15 queries. Record the visible Google position for each thread.
+        Cap at 15 queries. Most web search tools do not return a Google position.
+        Write "position unknown" and ask the user to confirm it before Gate 1. Never guess it.
 ```
 
 Record per thread: URL, subreddit, title, ranking keyword, Google position or AI citation source, post age.
