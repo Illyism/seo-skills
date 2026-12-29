@@ -23,10 +23,21 @@ Are DataForSEO tools in your tool list (serp, keywords_data, ai_optimization)?
     └── No → how many queries?
         ├── < 10 → live web search fallback. Record the Top-10 URLs per query by hand,
         │          tag every row source=websearch, and skip CPC-based filters.
-        └── >= 10 → stop and ask for DataForSEO credentials.
+        └── >= 10 → is another SERP reader connected that returns numbered results for a fixed country?
+            ├── Yes → use it for Workflow A. See "Without DataForSEO" below.
+            └── No → stop and ask for DataForSEO credentials.
 ```
 
 Why the 10-query cap: web search results are personalized and unstable, which is fine for a spot check and wrong for clustering a keyword list where one bad SERP merges two clusters.
+
+### Without DataForSEO
+
+Workflow A needs one thing: the Top-10 URLs per keyword, pulled the same way for every keyword. Any SERP reader that returns a position and a URL for a fixed country works.
+
+- One example, over Apify MCP `call-actor`: `khadinakbar/scrape-google-serp` with `queries` (the seed keywords), `countryCode: "US"`, `languageCode: "en"`, `maxResultsPages: 1`, `rowMode: "result"`. It returns `search_query`, `position`, and `url`. 50 keywords cost up to about USD 0.15, cap USD 0.20. Free plan: 10 result pages per run.
+- Show the cost, wait for a yes, and pass the cap as `callOptions.maxTotalChargeUsd`. Wait with `get-actor-run`, then page through every row with `get-dataset-items`.
+- Tag every row with its source, and never mix two sources in one clustering run.
+- A SERP reader returns no volume or CPC. Take volume from the user's own export. If there is none, keep the user's keyword order, leave `total_volume` as `null`, and skip Workflow B.
 
 ### REST helper
 
